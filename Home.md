@@ -2,4 +2,4 @@
 
 # Getting Started
 
-- [Setup] (https://github.com/Shivix/Genetic-Neural-Network/wiki/Setup)
+[-Setup] (https://github.com/Shivix/Genetic-Neural-Network/wiki/Setup)
