@@ -1,3 +1,3 @@
-#Welcome to the GenNet wiki!
+# Welcome to the GenNet wiki!
 
-#Getting Started
+# Getting Started
