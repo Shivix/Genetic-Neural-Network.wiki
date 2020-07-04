@@ -12,3 +12,5 @@ The constructor for the class must also be inherited from the GenNet class with 
 
 ``example(std::vector<float> *input) : GenNet(input, 4, 20, 10){ 
 }``
+
+The parameter of YOUR class must contain a vector which will also be given as a parameter for the base class. (See 'input' in example)
