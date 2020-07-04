@@ -1,4 +1,4 @@
-# Welcome to the Genetic-Neural-Network wiki!
+# Welcome to the GenNet wiki!
 
 ## Getting Started
 
