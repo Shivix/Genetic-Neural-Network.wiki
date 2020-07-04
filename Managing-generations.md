@@ -12,4 +12,6 @@ Takes a single parameter (an integer for how many networks should be replaced)
 This function will sort all the networks within a generation in *descending* order based on their fitness.
 
 ## mutateAll
-replaces x number of weights with new random weights where x is the integer parameter. **NOTE: Parameter should be the number of mutates PER LAYER**
+replaces x number of weights with new random weights where x is the integer parameter. 
+
+**NOTE: Parameter should be the number of mutates PER LAYER**
