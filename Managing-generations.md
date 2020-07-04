@@ -5,6 +5,7 @@ This function will replace half of each network with neurons from the network th
 
 ## cullAndReplacePop
 Takes a single integer parameter for how many networks to remove and replace. Culls the networks with the lowest fitness. New networks will have random weights.
+
 Takes a single parameter (an integer for how many networks should be replaced)
 
 ## sortFittest
