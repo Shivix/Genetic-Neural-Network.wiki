@@ -7,4 +7,4 @@
 
 ## Managing your networks
 - [Managing population](https://github.com/Shivix/Genetic-Neural-Network/wiki/Managing-generations)
-- [Using the network](https://github.com/Shivix/Genetic-Neural-Network/wiki/Using-the-output-of-the-network)
+- [Using a network](https://github.com/Shivix/Genetic-Neural-Network/wiki/Using-the-output-of-the-network)
