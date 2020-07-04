@@ -8,5 +8,7 @@ First create your own class for the neural network. Then it is recommended to in
 **NOTE: The input layer of the network must be given a vector of an integral or floating point type**
 The template type of the GenNet class is based on the type of data *within* the vector that will be passed to the input layer of the network.
 
-This class must then have an override for the following pure functions:
-setFitness
+The constructor for the class must also be inherited from the GenNet class with the parameters set based on the size of the network and generation that you desire.
+
+``example(std::vector<float> *input) : GenNet(input, 4, 20, 10){ 
+}``
